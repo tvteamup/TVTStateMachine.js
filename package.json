@@ -1,0 +1,22 @@
+{
+  "name": "tvt-state-machine",
+  "version": "1.0.0",
+  "description": "A simple framework for building finite state machines where each state is a different include file.",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc"
+  },
+  "files": [
+    "build/**/*"
+  ],
+  "devDependencies": {
+    "@types/node": "^24.5.1",
+    "typescript": "^x.x.x"
+  },
+  "keywords": [],
+  "author": "Greg Schoppe <gschoppe@gmail.com> (https://gschoppe.com)",
+  "license": "MIT",
+  "type": "module"
+}
